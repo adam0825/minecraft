@@ -1,0 +1,6 @@
+{
+  "name": "CraftVault",
+  "description": "Browse and download custom voxel skins and mods, and play in a free interactive voxel sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
